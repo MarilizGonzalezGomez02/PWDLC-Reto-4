@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Básica</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=ABeeZee:ital@0;1&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="calculadora">
+        <h1>Calculadora básica</h1>
+        <input type="text" id="pantalla" readonly value="0">
+        
+        <div class="botones">
+            <button class="btn-clear" onclick="limpiar()">C</button>
+            <button class="btn-operador-division" onclick="agregar('/')">/</button>
+            <button class="btn-operador-multiplicacion" onclick="agregar('*')">*</button>
+            <button class="btn-operador-resta" onclick="agregar('-')">-</button>
+            
+            <button onclick="agregar('7')">7</button>
+            <button onclick="agregar('8')">8</button>
+            <button onclick="agregar('9')">9</button>
+            <button class="btn-operador-suma fila-doble" onclick="agregar('+')">+</button>
+            
+            <button onclick="agregar('4')">4</button>
+            <button onclick="agregar('5')">5</button>
+            <button onclick="agregar('6')">6</button>
+            
+            <button onclick="agregar('1')">1</button>
+            <button onclick="agregar('2')">2</button>
+            <button onclick="agregar('3')">3</button>
+            <button class="btn-igual fila-doble" onclick="calcular()">=</button>
+            
+            <button class="btn-cero" onclick="agregar('0')">0</button>
+            <!-- Para hacer operaciones con punto decimal, es necesario descomentar la línea 40 -->
+            <!-- <button onclick="agregar('.')">.</button> -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
